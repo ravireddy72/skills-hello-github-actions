@@ -7,5 +7,5 @@ permissions:
 jobs:
   welcome:
     name: Post welcome comment
-    runs-on: latest-ubuntu
+    runs-on: ubuntu-latest
    
